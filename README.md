@@ -18,6 +18,4 @@ My work is split across [GitLab 🦊] and GitHub 🐙.
 
 ## GitHub stats
 
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=CardboardTurkey&theme=dark" alt="Anurag's GitHub stats">
-</p>
+[![CardboardTurkey's GitHub stats](https://github-stats-extended.vercel.app/api?username=CardboardTurkey&theme=dark)](https://github.com/stats-organization/github-stats-extended)
